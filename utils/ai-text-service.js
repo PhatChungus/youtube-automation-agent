@@ -2,6 +2,7 @@ const OpenAI = require('openai');
 const { Logger } = require('./logger');
 
 const GEMINI_MODELS = [
+  'gemini-helium',
   'gemini-4-hydrogen',
   'gemini-4-neon',
   'gemini-4-carbon',
@@ -23,12 +24,12 @@ const PROVIDERS = {
   openrouter: {
     name: 'OpenRouter',
     baseURL: 'https://openrouter.ai/api/v1',
-    defaultModel: 'openai/gpt-6.2-sol',
+    defaultModel: 'openrouter/free',
     models: [
+      'openrouter/free',
       'openai/gpt-6.2-sol',
       'anthropic/claude-fable-5.2',
       'anthropic/claude-sonnet-5.5',
-      'google/gemini-4-hydrogen',
       'moonshotai/kimi-k3.1-pro',
       'z-ai/glm-5.3',
       'deepseek/deepseek-v4.1-flash',
@@ -195,7 +196,7 @@ class AITextService {
 
     if (this.gemini) {
       const config = { maxOutputTokens: maxTokens };
-      if (!/^gemini-(?:3\.(?:[5-9]|\d{2,})|[4-9]|\d{2,})[.-]/.test(model)) config.temperature = temperature;
+      if (!/^gemini-(?:helium\b|(?:3\.(?:[5-9]|\d{2,})|[4-9]|\d{2,})[.-])/.test(model)) config.temperature = temperature;
       let response = await this.gemini.models.generateContent({
         model,
         contents: prompt,

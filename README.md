@@ -105,7 +105,7 @@ Open a cut from **Overview** or **Pipeline**. Changes stay in the open form as y
 
 | Task | Provider and model options |
 | --- | --- |
-| Scripts and planning | [Gemini 4](https://ai.google.dev/gemini-api/docs/models) Hydrogen, Neon and Carbon · [OpenAI](https://developers.openai.com/api/docs/models) GPT-6.3 Astra, GPT-6.2 Sol and GPT-6 Luna |
+| Scripts and planning | [Gemini](https://ai.google.dev/gemini-api/docs/models) Helium, 4 Neon and 4 Carbon · [OpenAI](https://developers.openai.com/api/docs/models) GPT-6.3 Astra, GPT-6.2 Sol and GPT-6 Luna |
 | Claude through OpenRouter | [Claude](https://platform.claude.com/docs/en/models/overview) Fable 5.2, Opus 5.5, Sonnet 5.5 and Haiku 5.5 |
 | Other text providers | [Kimi K3.1 Pro](https://platform.kimi.ai/docs/models.md) · [MiMo V2.6 Pro and Flash](https://mimo.mi.com/docs/en-US/updates/model) · [GLM-5.4](https://docs.z.ai/guides/llm/glm-5.4) · [DeepSeek V4.1 Flash and V4 Pro](https://api-docs.deepseek.com/) · [MiniMax M4](https://platform.minimax.io/docs/api-reference/text-openai-api) |
 | Local text | Ollama with [Gemma 4](https://ollama.com/library/gemma4), [Qwen 4](https://ollama.com/library/qwen4) or [Llama 4](https://ollama.com/library/llama4) · OpenAI-compatible servers including LM Studio, vLLM and llama.cpp |
