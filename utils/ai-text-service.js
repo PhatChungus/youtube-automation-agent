@@ -24,12 +24,12 @@ const PROVIDERS = {
   openrouter: {
     name: 'OpenRouter',
     baseURL: 'https://openrouter.ai/api/v1',
-    defaultModel: 'openai/gpt-6.2-sol',
+    defaultModel: 'openrouter/free',
     models: [
+      'openrouter/free',
       'openai/gpt-6.2-sol',
       'anthropic/claude-fable-5.2',
       'anthropic/claude-sonnet-5.5',
-      'google/gemini-4-hydrogen',
       'moonshotai/kimi-k3.1-pro',
       'z-ai/glm-5.3',
       'deepseek/deepseek-v4.1-flash',

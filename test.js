@@ -3277,10 +3277,10 @@ class SystemTest {
     }
 
     const currentOpenRouterModels = [
+      'openrouter/free',
       'openai/gpt-6.2-sol',
       'anthropic/claude-fable-5.2',
       'anthropic/claude-sonnet-5.5',
-      'google/gemini-4-hydrogen',
       'moonshotai/kimi-k3.1-pro',
       'z-ai/glm-5.3',
       'deepseek/deepseek-v4.1-flash',
