@@ -756,7 +756,7 @@ class CredentialManager {
         message: 'Select your preferred AI service:',
         choices: [
           { name: 'OpenAI (GPT-6.2 Sol)', value: 'openai' },
-          { name: 'Google Gemini (Gemini 4 Hydrogen)', value: 'gemini' },
+          { name: 'Google Gemini (Gemini Helium)', value: 'gemini' },
           { name: 'OpenRouter (400+ models, one API key)', value: 'openrouter' },
           { name: 'Kimi (Moonshot AI — K3.1 Pro)', value: 'kimi' },
           { name: 'MiMo (Xiaomi — V2.6 Pro)', value: 'mimo' },

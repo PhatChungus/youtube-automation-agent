@@ -12,7 +12,7 @@ Use `npm run walkthrough` to save a preset. For a custom model on a fresh instal
 
 | Provider | Configuration and model IDs |
 | --- | --- |
-| [Google Gemini](https://aistudio.google.com/apikey) | `GEMINI_API_KEY` · Default `gemini-4-hydrogen`<br>[`gemini-4-carbon`, `gemini-4-neon`, `gemini-3.8-flash`, `gemini-3.5-flash-lite`](https://ai.google.dev/gemini-api/docs/models) |
+| [Google Gemini](https://aistudio.google.com/apikey) | `GEMINI_API_KEY` · Default `gemini-helium`<br>[`gemini-4-carbon`, `gemini-4-neon`, `gemini-3.8-flash`, `gemini-3.5-flash-lite`](https://ai.google.dev/gemini-api/docs/models) |
 | [OpenAI](https://platform.openai.com/api-keys) | `OPENAI_API_KEY` · Default `gpt-6.2-sol`<br>[`gpt-6.3-astra`](https://developers.openai.com/api/docs/models/gpt-6.3-astra), [`gpt-6-luna`](https://developers.openai.com/api/docs/models) |
 | [OpenRouter](https://openrouter.ai/keys) | `OPENROUTER_API_KEY` · Default [`openai/gpt-6.2-sol`](https://openrouter.ai/openai/gpt-6.2-sol)<br>[Claude models](#claude-via-openrouter), [`z-ai/glm-5.4`](https://openrouter.ai/z-ai/glm-5.4), [`minimax/minimax-m4`](https://openrouter.ai/minimax/minimax-m4) |
 | [Moonshot Kimi](https://platform.kimi.ai/) | `MOONSHOT_API_KEY` · Default `kimi-k3.1-pro`<br>[`kimi-k3.1-pro-highspeed`, `kimi-k3`](https://platform.kimi.ai/docs/models.md) |

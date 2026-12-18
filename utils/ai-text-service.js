@@ -2,6 +2,7 @@ const OpenAI = require('openai');
 const { Logger } = require('./logger');
 
 const GEMINI_MODELS = [
+  'gemini-helium',
   'gemini-4-hydrogen',
   'gemini-4-neon',
   'gemini-4-carbon',
@@ -195,7 +196,7 @@ class AITextService {
 
     if (this.gemini) {
       const config = { maxOutputTokens: maxTokens };
-      if (!/^gemini-(?:3\.(?:[5-9]|\d{2,})|[4-9]|\d{2,})[.-]/.test(model)) config.temperature = temperature;
+      if (!/^gemini-(?:helium\b|(?:3\.(?:[5-9]|\d{2,})|[4-9]|\d{2,})[.-])/.test(model)) config.temperature = temperature;
       let response = await this.gemini.models.generateContent({
         model,
         contents: prompt,

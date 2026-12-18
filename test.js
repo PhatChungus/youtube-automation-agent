@@ -2847,7 +2847,7 @@ class SystemTest {
       geminiService.client = null;
       geminiService.providerName = 'Google Gemini';
 
-      for (const model of ['gemini-4-hydrogen', 'gemini-4-neon', 'gemini-4-carbon', 'gemini-3.8-flash']) {
+      for (const model of ['gemini-helium', 'gemini-4-neon', 'gemini-4-carbon', 'gemini-3.8-flash']) {
         geminiCalls.length = 0;
         geminiService.model = model;
         const geminiResult = await geminiService.generateText('gemini prompt', { temperature: 0.2 });
